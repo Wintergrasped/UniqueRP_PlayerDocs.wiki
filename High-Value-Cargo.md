@@ -1,12 +1,12 @@
 # Details
 
-Name: High Value Cargo (HVC)
-Category: _Mission_
-Cost To Start: _5,000_
-Cops Required: _2_
-Max Reward: _55,000_
+*Name: High Value Cargo (HVC)
+*Category: _Mission_
+*Cost To Start: _5,000_
+*Cops Required: _2_
+*Max Reward: _55,000_
 
-Technicality's:
+## Technicality's:
 * Can Only be done every 24 hrs MAX
 * Will fail if player is cuffed by police
 * Will fail if truck is destroyed
