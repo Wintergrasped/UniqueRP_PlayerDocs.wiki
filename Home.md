@@ -1,0 +1,11 @@
+Welcome to the UniqueRP wiki!
+
+# **Introduction**
+This Wiki has been created to help new players through the process of learning our new server as alot of features found on our server are only on our server it can be hard and confusing to learn especially when your new and the rate at which new updates are released. 
+
+
+## The Basic Starting Steps
+1. Register on the CAD @ http://uniquecad.cf/
+2. Get A job  - You get a job by going to the "Job Center" found on your map
+3. Make Money  - Simple Right? Well kinda sorta we will get into that
+4. Buy a car   - You can either buy a new car from the dealership or look for a used one in /vehiclelist or ask a player to sell you one of theirs.
