@@ -9,3 +9,6 @@ This Wiki has been created to help new players through the process of learning o
 2. Get A job  - You get a job by going to the "Job Center" found on your map
 3. Make Money  - Simple Right? Well kinda sorta we will get into that
 4. Buy a car   - You can either buy a new car from the dealership or look for a used one in /vehiclelist or ask a player to sell you one of theirs.
+
+## Get Started
+After Registering on the CAD you should get a job learn how on the [Getting A Job](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Getting-A-Job) page
