@@ -1,10 +1,10 @@
 # Details
 
 * Name: High Value Cargo (HVC)
-* Category: _Mission_
-* Cost To Start: _5,000_
-* Cops Required: _2_
-* Max Reward: _55,000_
+* Category: **_Mission_**
+* Cost To Start: **_,000_**
+* Cops Required: **_2_**
+* Max Reward: **_5,000_**
 
 ## Technicality's:
 * Can Only be done every 24 hrs MAX
