@@ -1,7 +1,7 @@
 Welcome to the UniqueRP wiki!
 
 # **Introduction**
-This Wiki has been created to help new players through the process of learning our new server as alot of features found on our server are only on our server it can be hard and confusing to learn especially when your new and the rate at which new updates are released. 
+This Wiki has been created to help new players through the process of learning our server as alot of features found on our server are only on our server it can be hard and confusing to learn especially when your new and the rate at which new updates are released. 
 
 
 ## The Basic Starting Steps
