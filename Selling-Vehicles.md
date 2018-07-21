@@ -1,0 +1,7 @@
+Our server has two was to sell a vehicle you own. You can either sell it back to the dealership or you can post it on our used vehicle listing.
+
+# Selling Back to the Dealership
+To sell a vehicle back to the dealer ship all you have to do is pull your vehicle out of one of the many garages around the map and drive it to the circle behind the dealership once in that circle when you press E the dealership will buy the vehicle back from you for exactly 50% of what you bought the vehicle for.
+
+# Listing in Used Vehicle
+Another option for selling a vehicle is to list it in the Used vehicle listings. To list a vehicle in Used Vehicle Listings simple pull the vehicle out of the garage and while sitting in it do the command _**/listvehicle {PRICE}**_ make sure to replace _{PRICE}_ with what you want to sell your vehicle for. Once your vehicle is listed you will get a sale ID for you to give to people to try to get them to buy your car all your upgrades will be saved on the vehicle so when the next player buys it. It will have the same paint, wheels, horn and performance upgrades. You can either pass your sale ID around and try to talk people into buying your car OR you can just wait for someone to see it in _/vehiclesales_ and buy it. If your vehicle sells while your offline you will be paid next time you join the game.
