@@ -1,4 +1,4 @@
-Our server has two was to sell a vehicle you own. You can either sell it back to the dealership or you can post it on our used vehicle listing.
+Our server has two ways to sell a vehicle you own. You can either sell it back to the dealership or you can post it on our used vehicle listing.
 
 # Selling Back to the Dealership
 To sell a vehicle back to the dealership all you have to do is pull your vehicle out of one of the many garages around the map and drive it to the circle behind the dealership once in that circle when you press E the dealership will buy the vehicle back from you for exactly 50% of what you bought the vehicle for.
