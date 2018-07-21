@@ -10,4 +10,5 @@
 * Can Only be done every 20 minutes MAX
 * Will not be accepted if vehicle is damaged
 * Will not be accepted if another player has already delivered the wanted vehicle
+* Will not be accepted if the vehicle is owned by ANY player
 
