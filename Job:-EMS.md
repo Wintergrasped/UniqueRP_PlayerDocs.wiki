@@ -1,5 +1,5 @@
-Name: _**EMS**_
-Base Salary: _**$1,400**_
+* Name: _**EMS**_
+* Base Salary: _**$1,400**_
 
 ## Job Levels:
 * **Ambulance**     - Salary _**$1,400**_
