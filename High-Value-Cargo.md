@@ -4,7 +4,7 @@
 * Category: **_Mission_**
 * Cost To Start: **_$15,000_**
 * Cops Required: **_2_**
-* Max Reward: **_5,000_**
+* Max Reward: **_$155,000_**
 
 ## Technicality's:
 * Can Only be done every 24 hrs MAX
