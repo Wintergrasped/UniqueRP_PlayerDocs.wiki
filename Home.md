@@ -8,7 +8,7 @@ This Wiki has been created to help new players through the process of learning o
 1. Register on the CAD @ http://uniquecad.cf/
 2. [Get A Job](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Getting-A-Job)  - You get a job by going to the "Job Center" found on your map
 3. [Make Money](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Generating-Income)  - Simple Right? Well kinda sorta we will get into that
-4. Buy a car   - You can either buy a new car from the dealership or look for a used one in /vehiclelist or ask a player to sell you one of theirs.
+4. [Buy a car](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Buying-a-car)   - You can either buy a new car from the dealership or look for a used one in /vehiclelist or ask a player to sell you one of theirs.
 5. Buy a house
 6. Buy a bussiness
 
