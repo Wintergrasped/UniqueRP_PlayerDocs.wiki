@@ -9,7 +9,7 @@ This is a relatively simple one that gets overlooked more than you think. Alot o
 For Specific Information on any of the jobs Look on the [Jobs](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Jobs) page
 
 ### Flip Cars
-Once you get a little money saved up If you are a good sales men this could be a good way to make some income. You can buy a car from the dealer and upgrade it then once you have it to where you want it you can then do /listvehicle {PRICE} to put it on the used vehicle list then you can go around telling people to buy your car with the Sale ID it gives you when you post your car. For more information on selling vehicle look at the [Selling Vehicles](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Selling-Vehicles) page
+Once you get a little money saved up If you are a good sales men this could be a good way to make some income. You can [buy a car ](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Buying-a-car) from the dealer and upgrade it then once you have it to where you want it you can then do /listvehicle {PRICE} to put it on the used vehicle list then you can go around telling people to buy your car with the Sale ID it gives you when you post your car. For more information on selling vehicle look at the [Selling Vehicles](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Selling-Vehicles) page
 
 ## Illegal forms of income
 Now we will go over some ways to make money maybe a little faster than your normal job but your consistently going to be looking over your shoulder as we have an active law enforcement team keeping an eye out for illegal activity's but if you get away with it the rewards can be huge.
