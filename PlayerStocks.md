@@ -13,4 +13,4 @@ To view your investment do _/mystocks_ and the server will then show you how man
 If you deiced you wish to sell some or all of your PlayerStocks after viewing the price or the value of your investment is is simple as it is to buy them _/sellstocks_ without any arguments it will sell just 1 share or if you do _/sellstocks {Ammount Of Shares}_ replacing _{Amount Of Shares}_ with the number of shares you wish to sell it will then sell the number of stocks you wish to sell and pay you the amount that that number of shares is worth.
 
 ## Price Calculation
-If you wish to know how the price of PlayerStocks is calculated look at the PlayerStocks: Algorthim page
+If you wish to know how the price of PlayerStocks is calculated look at the [PlayerStocks: Algorithm](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/PlayerStocks:-Algorthim) page
