@@ -82,6 +82,6 @@ Racism of any form even within role play is strictly against server rules. Anyon
 17. **Mic requirement**
 To achieve a high standard of RP, we require all players to use a mic in game. If you do not have a mic you will be removed from the game.
 
-18.**Paycheck rule for the business owners**:If admin has changed the paycheck amount then no business owner has right to put them higher or we will lower your rank right a way,no questions asked.(Since today I wen't to our database and saw that one business owner had set up a 3,500 check for himself and his friend....no fucking way.We will lower all of your ranks right a way if you go against our server rules.)
+18. **Paycheck rule for the business owners**:If admin has changed the paycheck amount then no business owner has right to put them higher or we will lower your rank right a way,no questions asked.(Since today I wen't to our database and saw that one business owner had set up a 3,500 check for himself and his friend....no fucking way.We will lower all of your ranks right a way if you go against our server rules.)
 
-19.**Car owners**:You can own max 4 cars even if our system allows more than 4.Spawn out only 3 cars max,if you got more of them spawned out an Admin will delete them to make sure you understand these rules.(No refunds)
+19. **Car owners**:You can own max 4 cars even if our system allows more than 4.Spawn out only 3 cars max,if you got more of them spawned out an Admin will delete them to make sure you understand these rules.(No refunds)
