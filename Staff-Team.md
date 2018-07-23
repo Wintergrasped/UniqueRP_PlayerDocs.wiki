@@ -4,13 +4,13 @@
 ## Administration Team
 * Owner: _**Delux (n0stalgia)**_
 
-* Head Admin: **Yackob123**
+* Head Admin: _**Yackob123**_
 
-* Admin: **Bezz**
+* Admin: _**Bezz**_
 
 ## Development Team
-* Lead Developer: **Delux**
+* Lead Developer: _**Delux**_
 
 * Developer: 
-**Wintergrasped**
-**Bezz**
+  * _**Wintergrasped**_
+  * _**Bezz**_
