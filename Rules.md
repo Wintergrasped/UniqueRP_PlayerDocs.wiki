@@ -1,4 +1,4 @@
-UniqueRP follows a line of serious Roleplay ONLY a lot of these rules are basic Roleplay guidelines. If you have questions about any of these rules or a question about being able to do an active please to not Hesitate to contact one of the UniqueRP staff team memebers.
+UniqueRP follows a line of serious Roleplay ONLY a lot of these rules are basic Roleplay guidelines. If you have questions about any of these rules or a question about being able to do an active please to not Hesitate to contact one of the UniqueRP staff team members.
 
 
 # UniqueRP Server Rules
