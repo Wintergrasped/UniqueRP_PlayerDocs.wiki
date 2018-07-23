@@ -5,6 +5,7 @@ The price of PlayerStocks is completely based upon the activity of the Community
 PlayerStocks price takes into consideration the the Number Of Players who have joined the Server the Number Of New player who have joined the server and the Time that all players have spent on the server (in a 24 hour time span). Below is the equation.
 
 ## The Actual Equation
+        * Base = 10
         * NewPlayerMultiplyed = 1.88
         * JoinMultiplyer = 1.05
         * PlayTimeMultiplyer = 1.65
