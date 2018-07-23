@@ -5,7 +5,7 @@ This Wiki has been created to help new players through the process of learning o
 
 
 ## The Basic Starting Steps
-1. Read the Rules page
+1. Read the [Rules](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Rules) page
 2. Register on the CAD @ http://uniquecad.cf/
 3. [Get A Job](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Getting-A-Job)  - You get a job by going to the "Job Center" found on your map
 4. [Make Money](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Generating-Income)  - Simple Right? Well kinda sorta we will get into that
