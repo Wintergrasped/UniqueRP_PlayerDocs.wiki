@@ -14,4 +14,4 @@ This Wiki has been created to help new players through the process of learning o
 7. Buy a business
 
 ## Get Started
-After Registering on the CAD you should get a job learn how on the [Getting A Job](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Getting-A-Job) page
+After reading the rules and Registering on the CAD you should get a job learn how on the [Getting A Job](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Getting-A-Job) page
