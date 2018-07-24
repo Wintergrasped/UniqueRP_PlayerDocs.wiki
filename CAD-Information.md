@@ -1,4 +1,4 @@
-Registering on the CAD is a simple process but Yackob123 likes to be extremely picky about how people go about doing it.
+Registering on the CAD is a simple process but, Yackob123 likes to be extremely picky about how people go about doing it.
 
 ## Steps To Register on CAD
 1. Go to http://5.189.174.3/#civreg
