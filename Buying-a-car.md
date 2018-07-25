@@ -1,5 +1,7 @@
 On our server we have two ways that a player can purchase a vehicle. One being from the dealership and one being from our Used Vehicle Listings.
 
+For information on our garage system look at the [Storing and Retrieving vehicles](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Storing-and-Retrieving-Vehicles) vehicles page
+
 ## Buying from the dealership
 Buying a car from the dealer is really simple you walk in and scroll through the stock of the dealer when you find a vehicle you like hit Buy. If you have the cash you will then be able to drive your new car out.
 
