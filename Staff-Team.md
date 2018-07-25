@@ -2,11 +2,11 @@
 
 
 ## Administration Team
-* Owner: _**Delux (n0stalgia)**_
+* Owner: _**Wintergrasped**_
 
-* Head Admin: _**Yackob123**_
+* Head Admin: _**Bezz**_
 
-* Admin: _**Bezz**_
+* Admin: _**Delux (n0stalgia)**_
 
 ## Development Team
 * Lead Developer: _**Delux**_
