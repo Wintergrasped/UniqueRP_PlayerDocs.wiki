@@ -3,6 +3,8 @@ Welcome to the UniqueRP wiki!
 # **Introduction**
 This Wiki has been created to help new players through the process of learning our server as alot of features found on our server are only on our server it can be hard and confusing to learn especially when your new and the rate at which new updates are released. 
 
+When you find the _**Member Code**_ give it to _**Wintergrasped**_ to get your _Member role_.
+
 
 ## The Basic Starting Steps
 1. Read the [Rules](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/Rules) page
