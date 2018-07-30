@@ -6,7 +6,11 @@
 
 * Head Admin: _**Bezz**_
 
-* Admin: _**Delux (n0stalgia)**_
+* Admin: 
+   * _**Delux (n0stalgia)**_
+   * _**Sippydip**_
+
+* Moderator: _**AlexOC24 (XCaptain)**_
 
 ## Development Team
 * Lead Developer: _**Delux**_
