@@ -14,6 +14,10 @@ Once you get a little money saved up If you are a good sales men this could be a
 ### Invest in PlayerStocks
 Our server runs a PlayerStocks system that if used wisely can be really profitable and does not require all that much to get started. I'm sure almost everyone know that basic principles of stocks trading work buy low sell high couldn't get much more simple than that. if you'd like to learn more about our PlayerStocks system take a look at the [PlayerStocks](https://github.com/Wintergrasped/UniqueRP_PlayerDocs/wiki/PlayerStocks) page
 
+### Start a business
+Starting a business although can be both expensive and challenging but with High Risk comes High Reward. Manage your company good and you can bask in amazing wealth manage your company wrong and you could lend up in the pit of banruptcy.
+Learn more about Start, Owning and managing a business on the Business Information page.
+
 ## Illegal forms of income
 Now we will go over some ways to make money maybe a little faster than your normal job but your consistently going to be looking over your shoulder as we have an active law enforcement team keeping an eye out for illegal activity's but if you get away with it the rewards can be huge.
 
