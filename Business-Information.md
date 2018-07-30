@@ -1,3 +1,41 @@
 Once you have a decent amount of money saved up however you did so you may want to start a Business this page will walk you through the steps and costs of starting you Business and will lead you to the pages explaining how to manage you company and how to expand your company into making even more money.
 
+## Starting A Business
+Starting a business is a simple task but not a cheap one. to start your business all you need is a name you want to name your business and the $2,560,000 for the inital business license once you have those you can do /regbusiness {BusinessName}
+
+## Hiring Employees(Script)
+To hire a Script Employee it is easy just have the $10,000 Recruitment fee in cash and then do /hireemployee a new employee will be found and hired on at you company. You will never see this person all you will is how much you pay him and how much money hes bringing into your company learn more in the managing employees section of this page.
+
+## Managing your Employee's(Script)
+To manage your Script Employee's you will have to navigate to a specific web page generated for your company first you need your Steam ID in HEX format so do /idme and above your mini-map it will display your steam ID in HEX format I sugeest taking a screenshot. you will then go to the link below replacing '_**STEAM_ID_HERE**_' with your steam ID.
+http://76.121.128.21/Business/Data/employees.php?STEAM_ID=_**STEAM_ID_HERE**_
+Below is an Example Employee management page
+http://76.121.128.21/Business/Data/employees.php?STEAM_ID=steam:110000107e894e5
+
+Now that we can see our Employee's and what the number are behind this lets take a look at the numbers we are seeing.
+First off we have ID that is the Employee's unique ID number you use this number to train or Fire this employee if you need to
+
+Second number we have Salary. This is the salary that you are paying this employee
+
+Third Number we have is Expenses this is how much the employee costs the company in terms of supplies, power, water and space
+
+The Fourth and final number we see here is Revenue this is the gross Revenue that the employee is earning you company.
+
+### Determining if an employee is profitable
+To determine if an Employee is a profitable employee (Not All Are) you add the Salary and the Expense numbers together and you want the total of those 2 numbers to be less than revenue if Salary + Expenses is less then Revenue then that Employee is profitable if Salary + Expenses is more then Revenue that employee is not profitable and is infact causing your company to lose money. So you should then either Train or Fire that specific Employee
+
+### Firing an Employee
+To Fire an employee all you have to do is get that employee's ID from the Employee Management page then go In-Game and do /fire {Employee_ID} and that will fire that Employee
+
+## Random Events & Issues
+These are random luck and chance events that can happen and can end up costing your company A LOT of money the chances of one of these events changes with what level your company is below I have the Company Level and the chance of a Random event Or Issue happening
+
+
+### Chance of Random Events Or Issues
+- Business Level has a 10 in 2000 Chance
+- Company Level has a 10 in 5000 Chance
+- Corporation Level has a 10 in 8000 Chance
+- International Level has a 10 in 12500 chance
+
+
 # **_THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET_**
