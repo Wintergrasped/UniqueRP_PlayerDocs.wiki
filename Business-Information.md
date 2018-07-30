@@ -8,7 +8,9 @@ To hire a Script Employee it is easy just have the $10,000 Recruitment fee in ca
 
 ## Managing your Employee's(Script)
 To manage your Script Employee's you will have to navigate to a specific web page generated for your company first you need your Steam ID in HEX format so do /idme and above your mini-map it will display your steam ID in HEX format I sugeest taking a screenshot. you will then go to the link below replacing '_**STEAM_ID_HERE**_' with your steam ID.
+
 http://76.121.128.21/Business/Data/employees.php?STEAM_ID=STEAM_ID_HERE
+
 Below is an Example Employee management page
 http://76.121.128.21/Business/Data/employees.php?STEAM_ID=steam:110000107e894e5
 
