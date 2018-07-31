@@ -39,5 +39,32 @@ These are random luck and chance events that can happen and can end up costing y
 - Corporation Level has a 10 in 8000 Chance
 - International Level has a 10 in 12500 chance
 
+# Expanding Your Business
+To expand your Business to the next level there are certain requirements you have to meet. These requirements change for what level your Business Currently is and what level you are trying to Upgrade too. Below are the steps to expansion in order
+
+## Expanding from Business to Company
+To expand your Business to a Company you simply need do the command /regcompany {COMPANY_NAME}
+Below are the Requirements to expand from Business to Company
+You Must
+* Have 15 Employees
+* Own the 'LB Power Broker Ice' Property
+* Have $6,874,000 in cash for License fee
+
+## Expanding from Company to Corporation
+To expand your Company to a Corporation you simply need do the command /regcorporation {CORPORATION_NAME}
+Below are the Requirements to expand from Company to Corporation
+You Must
+* Have 50 Employees
+* Own the 'LB Power Broker Conservative' Property
+* Have $12,850,000 in cash for License fee
+
+## Expanding from Corporation to International-Corporation
+To expand your Corporation to a International-Corporation you simply need do the command /reginternational {CORPORATION_NAME}
+Below are the Requirements to expand from Corporation to International-Corporation
+You Must
+* Have 120 Employees
+* Own the 'LB Power Broker Polished' Property
+* Have $25,987,000 in cash for License fee
+
 
 # **_THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET_**
