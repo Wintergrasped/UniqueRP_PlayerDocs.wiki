@@ -46,6 +46,7 @@ To expand your Business to the next level there are certain requirements you hav
 To expand your Business to a Company you simply need do the command /regcompany {COMPANY_NAME}
 Below are the Requirements to expand from Business to Company
 You Must
+* Already be a Business
 * Have 15 Employees
 * Own the 'LB Power Broker Ice' Property
 * Have $6,874,000 in cash for License fee
@@ -54,6 +55,7 @@ You Must
 To expand your Company to a Corporation you simply need do the command /regcorporation {CORPORATION_NAME}
 Below are the Requirements to expand from Company to Corporation
 You Must
+* Already be a Company
 * Have 50 Employees
 * Own the 'LB Power Broker Conservative' Property
 * Have $12,850,000 in cash for License fee
@@ -62,6 +64,7 @@ You Must
 To expand your Corporation to a International-Corporation you simply need do the command /reginternational {CORPORATION_NAME}
 Below are the Requirements to expand from Corporation to International-Corporation
 You Must
+* Already be a Corporation
 * Have 120 Employees
 * Own the 'LB Power Broker Polished' Property
 * Have $25,987,000 in cash for License fee
