@@ -40,7 +40,7 @@ These are random luck and chance events that can happen and can end up costing y
 - International Level has a 10 in 12500 chance
 
 # Expanding Your Business
-To expand your Business to the next level there are certain requirements you have to meet. These requirements change for what level your Business Currently is and what level you are trying to Upgrade too. Below are the steps to expansion in order
+To expand your Business to the next level there are certain requirements you have to meet. These requirements change for what level your Business Currently is and what level you are trying to Upgrade too. Below are the steps to expansion in order. All required Business Property is bought from LomBank(Free Property 16/17 on your map)
 
 ## Expanding from Business to Company
 To expand your Business to a Company you simply need do the command /regcompany {COMPANY_NAME}
