@@ -69,5 +69,21 @@ You Must
 * Own the 'LB Power Broker Polished' Property
 * Have $25,987,000 in cash for License fee
 
+# Running Your Business
+Now that we have our business registered and setup with employees and have checked all of employee's are profitable we need to keep this going without going bankrupt. to do this we need to manage our Business supplies. This sounds like a minor thing but can be a huge deal breaker. You need to keep your supplies up or your employee's wont have the supplies they need to make your company money but just cause you don't have supplies to make money doesn't mean your bills or expenses stop.
+
+## Business Supply Usage
+Your business uses supplies for its day to day running. Our Business system runs on a 30 minute (IRL Time) PayCycle this means every 30 minutes you get the money your employees have made you and the cost of your employee's is deducted from your money. Every PayCycle your company uses an amount of supplies this amount changes depending on what license level your business is. Below is a list of the amount of supplies ech business uses every PayCycle
+Supply Usage Chart
+- Business Uses 200
+- Company Uses 400
+- Corporation Uses 600
+- International Uses 800
+
+## Checking Your Supplies
+You can check the supply level of your business by doing _**/checksupplies**_ that will display the ammount of supplies you have on hand. You want to keep your supplies as full as possible.
+
+
+
 
 # **_THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET_**
