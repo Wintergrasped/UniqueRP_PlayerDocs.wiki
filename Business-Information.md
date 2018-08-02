@@ -75,13 +75,19 @@ Now that we have our business registered and setup with employees and have check
 ## Business Supply Usage
 Your business uses supplies for its day to day running. Our Business system runs on a 30 minute (IRL Time) PayCycle this means every 30 minutes you get the money your employees have made you and the cost of your employee's is deducted from your money. Every PayCycle your company uses an amount of supplies this amount changes depending on what license level your business is. Below is a list of the amount of supplies ech business uses every PayCycle
 Supply Usage Chart
-- Business Uses 200
-- Company Uses 400
-- Corporation Uses 600
-- International Uses 800
+- Business Uses _200_
+- Company Uses _400_
+- Corporation Uses _600_
+- International Uses _800_
 
 ## Checking Your Supplies
 You can check the supply level of your business by doing _**/checksupplies**_ that will display the ammount of supplies you have on hand. You want to keep your supplies as full as possible.
+
+## Getting More Supplies
+To get more supplies for your business do _**/getsupply**_ this will set a way point to 1 of the spawn locations for Business Supplies drive to the way point and in the area the way point was there will be a green circle walk into it and hit E that will add _**200**_ Supplies to your business. This dose not cost anything other than your time. Your Business can only hold a certain amount of supplies when you do _**/checksupplies**_ the last number is your max supplies.
+
+# **If All Fails and you go negative**
+If you end up messing up your business and going millions if not billions into debt there is another option rather than trying to pay all that debt off. you can do **_/bankrupt_** _**ONLY DO THIS COMMAND IF YOU POSITIVELY HAVE TO**_ Doing **_/bankrupt_** will reset you completely and will allow you to restart fresh Keep in mind this wipes EVERYTING your money, your cars, you stocks, your houses, your guns, your bank (Although it wont display at first) Everything will be reset.
 
 
 
