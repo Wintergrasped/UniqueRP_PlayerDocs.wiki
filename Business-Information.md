@@ -87,7 +87,7 @@ You can check the supply level of your business by doing _**/checksupplies**_ th
 To get more supplies for your business do _**/getsupply**_ this will set a way point to 1 of the spawn locations for Business Supplies drive to the way point and in the area the way point was there will be a green circle walk into it and hit E that will add _**200**_ Supplies to your business. This dose not cost anything other than your time. Your Business can only hold a certain amount of supplies when you do _**/checksupplies**_ the last number is your max supplies.
 
 # **If All Fails and you go negative**
-If you end up messing up your business and going millions if not billions into debt there is another option rather than trying to pay all that debt off. you can do **_/bankrupt_** _**ONLY DO THIS COMMAND IF YOU POSITIVELY HAVE TO**_ Doing **_/bankrupt_** will reset you completely and will allow you to restart fresh Keep in mind this wipes EVERYTING your money, your cars, you stocks, your houses, your guns, your bank (Although it wont display at first) Everything will be reset.
+If you end up messing up your business and going millions if not billions into debt there is another option rather than trying to pay all that debt off. you can do **_/bankrupt_** _**ONLY DO THIS COMMAND IF YOU POSITIVELY HAVE TO**_ Doing **_/bankrupt_** will reset you completely and will allow you to restart fresh Keep in mind this wipes EVERYTING your money, your cars, your stocks, your houses, your guns, your bank (Although it wont display at first) Everything will be reset.
 
 
 
