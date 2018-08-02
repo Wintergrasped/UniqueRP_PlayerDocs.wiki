@@ -1,6 +1,6 @@
 Once you have a decent amount of money saved up however you did so you may want to start a Business this page will walk you through the steps and costs of starting you Business and will lead you to the pages explaining how to manage you company and how to expand your company into making even more money.
 
-## Starting A Business
+# Starting A Business
 Starting a business is a simple task but not a cheap one. to start your business all you need is a name you want to name your business and the $2,560,000 for the inital business license once you have those you can do /regbusiness {BusinessName}
 
 ## Hiring Employees(Script)
