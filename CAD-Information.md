@@ -1,7 +1,6 @@
-Registering on the CAD is a simple process but, Yackob123 likes to be extremely picky about how people go about doing it.
 
 ## Steps To Register on CAD
-1. Go to http://5.189.174.3/#civreg
+1. Go to http://uniquerp.xyz/OpenCAD
 2. In the _**'Name'**_ box you fill in your RP name (RP Names must be realistic)
 3. I'm pretty sure you can figure out the rest of this page
 4. Once Registered you can then Login.
